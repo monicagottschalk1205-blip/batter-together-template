@@ -6,7 +6,7 @@ const CONFIG = {
   ownerName: "Linda",
   city: "Kansas City",
   phone: "(816) 555-0147",
-  email: "hello@battertogetherkc.com",
+  email: "hello@battertogether.example",
   instagram: "@battertogether",
 };
 
